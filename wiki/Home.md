@@ -1,7 +1,7 @@
 <br />
 <p align="center">
   <a href="https://github.com/palexdev/MaterialFX">
-    <img src=https://imgur.com/7NdnoFl.png" alt="Logo">
+    <img src="https://imgur.com/7NdnoFl.png" alt="Logo">
   </a>
 </p>
 

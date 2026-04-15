@@ -13,7 +13,7 @@
 <br />
 <p align="center">
   <a href="https://github.com/palexdev/MaterialFX">
-    <img src=https://imgur.com/7NdnoFl.png" alt="Logo">
+    <img src="https://imgur.com/7NdnoFl.png" alt="Logo">
   </a>
 </p>
 
@@ -308,7 +308,7 @@ The two most annoying issues caused by this system are:
 
 **End of the rant**  
 How can I fix it? I asked myself many many times.  
-Recently I've been working on a rewrite of [MaterialFX](https://github.com/palexdec/MaterialFX/tree/rewrite), this new
+Recently I've been working on a rewrite of [MaterialFX](https://github.com/palexdev/MaterialFX/tree/rewrite), this new
 version will have controls based on the new Material Design 3 Guidelines, will implement modular themes thanks to the
 usage of [SASS](https://sass-lang.com/) and a Theming API that will let user change themes, implement new ones, very easily.  
 So the idea is to backport at least the concept on the main branch at least until the rewrite is done.
@@ -317,6 +317,11 @@ So the idea is to backport at least the concept on the main branch at least unti
 
 <details>
 <summary>Previous System (changed because of performance issues)</summary>
+
+> **Note:** The classes referenced below (`MFXThemeManager`, `Themes`, `Stylesheets`) have been removed
+> in version 11.14.0+ and replaced by the **New system** described further below. This section is kept
+> for historical reference only; the code examples will **not** compile against the current library.
+
 An interface called `Theme` allows users to define custom themes entries. It defines the bare minimum for a theme,
 its path and a way to load it.  
 There are two implementations of this interface:
